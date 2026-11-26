@@ -1,0 +1,9 @@
+[
+  {"kind": 1, "en": "(no savegames)", "ja": "（セーブデータなし）"},
+  {"kind": 1, "en": "(old savegame)", "ja": "（古いセーブデータ）"},
+  {"kind": 1, "en": "Gametime: (unknown)\nHealth: (unknown)\n(old savegame)", "ja": "経過時間: （不明）\n体力: （不明）\n（古いセーブデータ）"},
+  {"kind": 1, "en": "Custom", "ja": "カスタム"},
+  {"kind": 1, "en": "Automatic (Native)", "ja": "自動（画面に合わせる）"},
+  {"kind": 1, "en": "Starting up...", "ja": "起動中……"},
+  {"kind": 1, "en": "Awaiting gamestate...", "ja": "準備中……"}
+]
