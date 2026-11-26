@@ -25,6 +25,10 @@ def duration(k):
     except Exception:
         return 0
 
+# voice 以外のチャンネルで鳴るが、せりふ・場内放送・無線なので字幕にする音
+ALSO = {'church/dispatch.wav', 'crypt1/chase.wav', 'rocket/mech1pa_stand_clear.wav'} |     {'rocket/ls_%s.wav' % x for x in ('1098765sec', '15sec', '1min', '1min30sec', '2min', '30sec', '54321', 'attention',
+                                       'fueling', 'intruder', 'launch', 'launch_aborted', 'tower', 'v2_test_complete')} |     {'sfm/tank_com_%02d.wav' % i for i in range(1, 10)}
+
 def main():
     tr = json.load(open(os.path.join(ROOT, 'work', 'transcript.json'), encoding='utf-8'))
     defs = sound_defs()
@@ -32,7 +36,7 @@ def main():
     for k in sorted(tr):
         t = tr[k].strip()
         ch, name, src = defs.get(k, ('none', '', ''))
-        if ch == 'other': continue
+        if ch == 'other' and k.split('/', 2)[2] not in ALSO: continue
         if not re.search(r'[A-Za-z]{2}', t): continue
         out.append({'id': k, 'en': t, 'sec': round(duration(k), 2), 'name': name, 'map': k.split('/')[2]})
     json.dump(out, open(os.path.join(ROOT, 'text', 'subs_master.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)

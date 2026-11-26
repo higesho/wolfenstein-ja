@@ -11,7 +11,7 @@ Steam で販売されている PC 版を対象にしています。
 
 | 作品 | 状態 | ダウンロード |
 |---|---|---|
-| リターン・トゥ・キャッスル・ウルフェンシュタイン（Return to Castle Wolfenstein） | 公開中（v1.0） | [RTCW_JP.zip](https://github.com/higesho/wolfenstein-ja/releases/tag/rtcw-v1.0) |
+| リターン・トゥ・キャッスル・ウルフェンシュタイン（Return to Castle Wolfenstein） | 公開中（v1.1） | [RTCW_JP.zip](https://github.com/higesho/wolfenstein-ja/releases/tag/rtcw-v1.1) |
 
 入れ方と外し方は、サイトの各作品のページをご覧ください。
 どのパッチも、ゲームのファイルを書き換えません。配布物には原作のプログラムやデータは入っていません。

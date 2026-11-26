@@ -2,7 +2,7 @@
 import os, zipfile, shutil
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 REL = os.path.join(ROOT, 'release')
-VER = '1.0'
+VER = '1.1'
 README = """リターン・トゥ・キャッスル・ウルフェンシュタイン 日本語化パッチ v{ver}
 ==============================================================
 
@@ -34,6 +34,10 @@ Steam 版「Return to Castle Wolfenstein」（PC、シングルプレイ）を�
 ・ほかの MOD やツールが winmm.dll を使っているときは、同時には使えません。
 
 ■ 更新履歴
+v1.1（2026-11-26）
+・字幕が出ていなかった音声に字幕を付けました（ロケット基地の場内放送、
+  クーゲルシュタットの戦車長の無線、教会と地下墓所の会話など 26 件）。
+・セーブデータが無いときの表示「(no savegames)」を日本語にしました。
 v1.0（2026-11-26）
 ・最初の公開。
 

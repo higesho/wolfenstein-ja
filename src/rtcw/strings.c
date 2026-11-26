@@ -93,7 +93,9 @@ void strings_apply(HMODULE mod, int kind)
                 } else {
                     char *n = malloc(jn + 1);
                     memcpy(n, js, jn); n[jn] = 0;
-                    if (!repoint(mod, (DWORD)s, (DWORD)n)) jlog("no ref for %s", es);
+                    int r = repoint(mod, (DWORD)s, (DWORD)n);
+                    if (!r) jlog("no ref for %s", es);
+                    else jlog("strings: %s -> %d refs", es, r);
                 }
                 s += en;
             }

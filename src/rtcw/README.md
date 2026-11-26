@@ -18,13 +18,14 @@ Steam 版 Return to Castle Wolfenstein（シングルプレイ、`WolfSP.exe`）
 ## ファイル
 
 - `rtcw_jp.c` … DLL 本体（API の横取り、ui / cgame の命令の横取り、日本語の字の描画）
-- `subs.c` … 字幕、`strings.c` … DLL の中の英語の文字列の差し替え（今は使っていません）
+- `subs.c` … 字幕、`strings.c` … DLL の中に直に書かれた英語の文字列の差し替え（`tools/make_strings.py` で作る表）
 - `testio.c` … 試験版だけに入る道具（命令ファイルからのコンソール命令・キー・クリックの注入）。`build.bat test` で試験版を作ります
 - `build.bat` … 配布版（`..\build\winmm.dll`）を作ります。中に入れるデータは `..\build` に置きます
 - `tools/extract.py` … pk3 からメニュー・文章・文字列を取り出す
 - `tools/chunks.py` … 訳を分けて頼み、確かめ、まとめる（色の指定・改行・書式・行数・EUC-JP の確認）
 - `tools/make_text.py` `tools/make_subs.py` `tools/make_font.py` `tools/make_pk3.py` … 日本語のメニュー・文章・字幕・字の絵・pk3 を作る
+- `tools/check_menus.py` … 日本語のメニューが、訳した文字列のほかは英語版と同じ並びか確かめる
 - `tools/rt.py` … 試験版を起動して命令を送り、ゲームの screenshot 命令で画面を撮る
 - `glossary.tsv` `style.md` … 用語集と訳し方の決まり
 
-組み立ての順: `extract.py` → 訳 → `chunks.py merge` → `make_text.py` → `make_subs.py` → `make_font.py build/chars.txt` → `make_pk3.py` → `build.bat` → `make_zip.py`
+組み立ての順: `extract.py` → 訳 → `chunks.py merge` → `make_text.py` → `make_subs.py` → `make_strings.py` → `make_font.py build/chars.txt` → `make_pk3.py` → `build.bat` → `make_zip.py`
