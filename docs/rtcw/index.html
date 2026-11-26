@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>リターン・トゥ・キャッスル・ウルフェンシュタイン 日本語化パッチ — ウルフェンシュタイン シリーズ 日本語化プロジェクト</title>
+<meta name="description" content="Steam 版 Return to Castle Wolfenstein を日本語で遊べるようにする、非公式のファンメイドパッチ。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="リターン・トゥ・キャッスル・ウルフェンシュタイン 日本語化パッチ">
+<meta property="og:description" content="Steam 版 Return to Castle Wolfenstein を日本語で遊べるようにする、非公式のファンメイドパッチ。">
+<meta property="og:url" content="https://higesho.github.io/wolfenstein-ja/rtcw/">
+<meta property="og:image" content="https://higesho.github.io/wolfenstein-ja/rtcw/img/interrogation.jpg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header class="jpn" id="jpn"><div class="jpn-band"><a class="jpn-home" href="https://higesho.github.io/ja/">日本語化プロジェクト</a></div></header>
+<script src="https://higesho.github.io/ja/nav.js"></script>
+
+<main class="band">
+<section class="hero">
+<p class="sub">Return to Castle Wolfenstein</p>
+<h1>リターン・トゥ・キャッスル・ウルフェンシュタイン 日本語化パッチ</h1>
+<p class="tag">Steam 版の「Return to Castle Wolfenstein」（PC、シングルプレイ）を日本語で遊べるようにする、非公式のファンメイドパッチです。
+メニューや設定の画面、作戦の指令書と手帳、ドイツ側の文書や日記、任務の目標、アイテムの名前やゲーム中の知らせを日本語にし、
+ムービーや兵士の会話には日本語の字幕を付けています。
+ゲームのフォルダに DLL をひとつ置くだけで使えます。ゲームのファイルは書き換えず、DLL を消せば英語に戻ります。</p>
+<p><a class="dl" href="https://github.com/higesho/wolfenstein-ja/releases/tag/rtcw-v1.0">ダウンロード（GitHub）</a>（v1.0）</p>
+</section>
+
+<div class="text">
+<h2>どんなゲーム？</h2>
+<p>リターン・トゥ・キャッスル・ウルフェンシュタインは、2001年に発表された一人称視点のシューティングゲームです。
+1992年の『Wolfenstein 3D』の流れをくみ、Quake III Arena のエンジンで作られています。</p>
+<p>舞台は1943年のドイツ。米国の秘密作戦局（OSA）の工作員 B.J.ブラスコビッチは、ナチスの SS 超常現象部門の動きを探るうちに捕らえられ、
+ウルフェンシュタイン城の地下牢から脱出するところから物語が始まります。
+SS 超常現象部門は、古代の暗黒の王ハインリヒ1世を甦らせようとしていました。</p>
+<p>城の地下墓地、雪山の基地、秘密兵器の研究所と、各地の任務をこなしながら、指令書や手帳、敵の文書から計画の全体を明らかにしていきます。</p>
+</div>
+
+<h2>画面</h2>
+<div class="shots">
+  <figure><img src="img/title.jpg" alt="タイトル画面" loading="lazy"><figcaption>タイトル</figcaption></figure>
+  <figure><img src="img/interrogation.jpg" alt="地下牢の尋問の場面で字幕が出る画面" loading="lazy"><figcaption>地下牢の尋問</figcaption></figure>
+  <figure><img src="img/cutscene.jpg" alt="ドイツ兵のせりふの字幕が出るムービーの画面" loading="lazy"><figcaption>ムービーの字幕</figcaption></figure>
+  <figure><img src="img/briefing.jpg" alt="任務の指令書の画面" loading="lazy"><figcaption>任務の指令書</figcaption></figure>
+  <figure><img src="img/notebook.jpg" alt="作戦目標と指令が書かれた手帳の画面" loading="lazy"><figcaption>手帳</figcaption></figure>
+  <figure><img src="img/castle.jpg" alt="城の廊下で MP40 を拾った画面" loading="lazy"><figcaption>ウルフェンシュタイン城</figcaption></figure>
+</div>
+
+<div class="text">
+<h2>入れ方</h2>
+<ol>
+<li>ダウンロードした <code>RTCW_JP.zip</code> を展開します。</li>
+<li>中の <code>winmm.dll</code> を、ゲームのフォルダ（<code>WolfSP.exe</code> があるフォルダ）に置きます。Steam のライブラリでゲームを右クリックし、「管理」→「ローカルファイルを閲覧」で開けます。</li>
+<li>いつもどおり Steam から起動します（シングルプレイ）。</li>
+</ol>
+<p>Steam 版の「Return to Castle Wolfenstein」のシングルプレイで使えます。</p>
+
+<h2>外し方</h2>
+<ul>
+<li>ゲームのフォルダから <code>winmm.dll</code> を消せば、英語版に戻ります。</li>
+<li>パッチは日本語のデータを <code>%LOCALAPPDATA%\RTCW_JP</code> フォルダに置いて使います。外したあとは、このフォルダも消してかまいません。</li>
+</ul>
+
+<h2>遊ぶときの注意</h2>
+<ul>
+<li>声は英語のままで、字幕が日本語で出ます。叫び声や物音、わざと聞き取れないつぶやきには字幕は出ません。</li>
+<li>セーブデータは英語版と共通です。パッチを入れたり外したりしても続きから遊べます。セーブの説明（経過時間・体力）は、セーブしたときの言語で残ります。</li>
+<li>読み込み中の画面の大きな文字（please wait など）、タイトルのロゴ、地図や絵に描かれた文字、スタッフクレジット、キーの名前（ENTER など）、武器の型番（MP40 など）は英語のままです。</li>
+<li>マルチプレイ（<code>WolfMP.exe</code>）は対象外です。</li>
+<li>ほかの MOD やツールが <code>winmm.dll</code> を使っているときは、同時には使えません。</li>
+</ul>
+
+<h2>更新履歴</h2>
+<ul>
+<li>v1.0（2026-11-26）: 最初の公開。</li>
+</ul>
+
+<h2>ご意見・誤訳の報告</h2>
+<p>誤訳や不自然な訳に気づいたら、<a href="https://github.com/higesho/wolfenstein-ja/issues">GitHub の Issues</a> で教えてください。</p>
+
+<h2>クレジット</h2>
+<ul>
+<li>日本語の文字は、Noto Serif JP（Adobe、SIL Open Font License 1.1）から作った絵を使っています。ライセンスは配布物の <code>OFL.txt</code> にあります。</li>
+<li>字幕の元の英語は、ゲームの音声を書き起こしたものです。</li>
+<li>このパッチの使用は自己責任でお願いします。</li>
+<li>配布物には原作のプログラムやデータは入っていません。</li>
+</ul>
+</div>
+</main>
+
+<footer class="foot"><div class="band">
+  <p>非公式のファン翻訳です。開発元・販売元とは関係ありません。</p>
+  <p>Return to Castle Wolfenstein と Wolfenstein は id Software LLC（ZeniMax Media 傘下）の商標です。ゲームの画像・文章の権利は原作の権利者（id Software、Gray Matter Interactive、Activision ほか）にあります。</p>
+</div></footer>
+</body>
+</html>

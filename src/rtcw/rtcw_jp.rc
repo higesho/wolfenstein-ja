@@ -1,0 +1,33 @@
+#pragma code_page(65001)
+#include <winver.h>
+#include "resource.h"
+IDR_PK3 RCDATA "..\build\zzjp.pk3"
+IDR_GLYPHMAP RCDATA "..\build\glyphmap.bin"
+IDR_STRINGS RCDATA "..\build\strings.bin"
+IDR_SUBS RCDATA "..\build\subs.bin"
+
+1 VERSIONINFO
+FILEVERSION 1,0,0,0
+PRODUCTVERSION 1,0,0,0
+FILEOS 0x40004L
+FILETYPE VFT_DLL
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041104B0"
+    BEGIN
+      VALUE "CompanyName", "higesho"
+      VALUE "ProductName", "リターン・トゥ・キャッスル・ウルフェンシュタイン 日本語化パッチ（非公式）"
+      VALUE "FileDescription", "リターン・トゥ・キャッスル・ウルフェンシュタイン 日本語化パッチ（非公式）"
+      VALUE "FileVersion", "1.0.0.0"
+      VALUE "ProductVersion", "1.0"
+      VALUE "InternalName", "RTCW_JP"
+      VALUE "OriginalFilename", "winmm.dll"
+      VALUE "Comments", "https://higesho.github.io/wolfenstein-ja/rtcw/"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0411, 1200
+  END
+END
