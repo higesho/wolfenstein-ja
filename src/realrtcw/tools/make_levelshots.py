@@ -19,7 +19,8 @@ OUT = os.path.join(ROOT, 'build', 'pk3', 'levelshots')
 PREV = os.path.join(ROOT, 'work', 'ls_preview')
 RJP = os.path.join(os.path.dirname(os.path.dirname(ROOT)), 'Return to Castle Wolfenstein', '_jp')
 STYLES = {'type': (r'C:\Windows\Fonts\BIZ-UDMinchoM.ttc', (45, 45, 55), 1.45),
-          'hand': (r'C:\Windows\Fonts\HGRKK.TTC', (30, 40, 150), 1.35),
+          # 手書きの目標は Klee One（SIL OFL。github.com/google/fonts の ofl/kleeone から work/fonts/kleeone に置く）
+          'hand': (os.path.join(ROOT, 'work', 'fonts', 'kleeone', 'KleeOne-SemiBold.ttf'), (30, 40, 150), 1.35),
           'bubble': (r'C:\Windows\Fonts\NotoSansJP-VF.ttf', (25, 30, 60), 1.25)}
 NO_BEFORE = set('、。，．・：；？！」』）］｝〉》】ゝゞーぁぃぅぇぉっゃゅょゎァィゥェォッャュョヮヵヶ々…‥〜')
 _rtcw = None
@@ -150,7 +151,8 @@ def draw_block(img, b, mp):
                 j = i
                 while j < len(l) and l[j][1]: j += 1
                 sx = x + f.getlength(s[:i]); ex = x + f.getlength(s[:j])
-                yy = y + size * 0.55
+                bb = f.getbbox('目')          # 線は字の上下のまん中に引く
+                yy = y + (bb[1] + bb[3]) / 2
                 d.line((sx - 2, yy, ex + 2, yy + 1), fill=color + (230,), width=max(2, size // 9))
                 i = j
             else:

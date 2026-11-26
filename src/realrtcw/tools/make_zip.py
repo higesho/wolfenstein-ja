@@ -2,7 +2,7 @@
 import os, zipfile, shutil
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..'))
 REL = os.path.join(ROOT, 'release')
-VER = '1.0'
+VER = '1.1'
 README = """RealRTCW 日本語化パッチ v{ver}
 ==============================
 
@@ -33,12 +33,15 @@ Steam 版「RealRTCW」（5.44 系、シングルプレイ）を日本語で遊�
 ・ほかの MOD やツールが winmm.dll を使っているときは、同時には使えません。
 
 ■ 更新履歴
+v1.1（2026-11-26）
+・読み込み画面の手書きの目標の字を、フリーフォントの Klee One に替えました。
 v1.0（2026-11-26）
 ・最初の公開。
 
 ■ クレジット
-・メニューと字幕の文字は Noto Sans JP（SIL Open Font License 1.1）から作った絵を
-  winmm.dll に入れて使っています。ライセンスは同梱の OFL.txt をご覧ください。
+・メニューと字幕の文字は Noto Sans JP、読み込み画面の手書きの文字は Klee One
+  （どちらも SIL Open Font License 1.1）から作った絵を winmm.dll に入れて使っています。
+  ライセンスは同梱の OFL.txt をご覧ください。
 ・作戦の文書の訳の一部は、同じ作者の「Return to Castle Wolfenstein 日本語化パッチ」と共通です。
 ・このパッチの使用は自己責任でお願いします。
 ・配布物には原作のプログラムやデータは入っていません。
@@ -58,8 +61,10 @@ def main():
     body = ofl[ofl.index('This Font Software is licensed'):]
     ofl = ('The Japanese characters drawn by winmm.dll, and the Japanese text in the replaced menu\n'
            'images, are bitmap images rendered from Noto Sans JP (variable font, weights 600-800).\n'
+           'The handwritten Japanese on the loading screens is rendered from Klee One (SemiBold).\n'
            'No font file is included.\n\n'
-           "Noto Sans JP: Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.\n\n") + body
+           "Noto Sans JP: Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'.\n"
+           'Klee One: Copyright 2020 The Klee Project Authors (https://github.com/fontworks-fonts/Klee)\n\n') + body
     open(os.path.join(REL, 'OFL.txt'), 'w', encoding='utf-8-sig', newline='').write(ofl)
     shutil.copy(os.path.join(ROOT, 'build', 'winmm.dll'), os.path.join(REL, 'winmm.dll'))
     zp = os.path.join(REL, 'RealRTCW_JP.zip')
